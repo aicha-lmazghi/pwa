@@ -1,0 +1,110 @@
+.pwa-install-prompt {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  max-width: 90%;
+  width: 100%;
+  max-width: 500px;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateX(-50%) translateY(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+}
+
+.install-content {
+  background: white;
+  border-radius: 15px;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.install-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.install-text {
+  flex: 1;
+}
+
+.install-text strong {
+  display: block;
+  color: #667eea;
+  margin-bottom: 5px;
+  font-size: 1rem;
+}
+
+.install-text p {
+  margin: 0;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.install-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.install-button:hover {
+  transform: scale(1.05);
+}
+
+.dismiss-button {
+  background: transparent;
+  border: none;
+  color: #999;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 5px;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.dismiss-button:hover {
+  color: #333;
+}
+
+@media (max-width: 480px) {
+  .install-content {
+    padding: 12px 15px;
+    gap: 10px;
+  }
+
+  .install-icon {
+    font-size: 1.5rem;
+  }
+
+  .install-text strong {
+    font-size: 0.9rem;
+  }
+
+  .install-text p {
+    font-size: 0.75rem;
+  }
+
+  .install-button {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+}

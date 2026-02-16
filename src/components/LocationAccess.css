@@ -1,0 +1,342 @@
+.location-access-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.location-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.location-card h2 {
+  text-align: center;
+  color: #667eea;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.error-message {
+  background: #fee;
+  color: #c33;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.permission-help {
+  margin-top: 15px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.permission-help ol {
+  margin: 10px 0;
+  padding-left: 20px;
+}
+
+.permission-help li {
+  margin: 5px 0;
+}
+
+.permission-warning {
+  background: #fff3cd;
+  color: #856404;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  border: 1px solid #ffc107;
+}
+
+.pwa-permission-notice {
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  border: 2px solid #2196f3;
+}
+
+.pwa-permission-notice h3 {
+  margin-top: 0;
+  color: #1565c0;
+  font-size: 1.2rem;
+}
+
+.pwa-permission-notice ol {
+  text-align: left;
+  margin: 15px 0;
+  padding-left: 25px;
+}
+
+.pwa-permission-notice li {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.pwa-permission-notice .note {
+  margin-top: 15px;
+  font-style: italic;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.pwa-hint {
+  background: #fff9c4;
+  color: #f57f17;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.location-placeholder {
+  text-align: center;
+  padding: 40px;
+}
+
+.location-icon {
+  font-size: 5rem;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.location-placeholder p {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.location-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.get-location-button,
+.watch-location-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.get-location-button:hover,
+.watch-location-button:hover {
+  transform: scale(1.05);
+}
+
+.watch-location-button {
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+}
+
+.loading-container {
+  text-align: center;
+  padding: 40px;
+}
+
+.loading-spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.location-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.coordinates-display {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.coordinate-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1rem;
+}
+
+.coordinate-item .label {
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.coordinate-item .value {
+  font-family: 'Courier New', monospace;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.location-details {
+  background: #f8f9ff;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  color: #666;
+  font-weight: 600;
+}
+
+.detail-value {
+  color: #333;
+  font-weight: 500;
+}
+
+.location-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.maps-button,
+.copy-button,
+.refresh-button,
+.stop-watch-button {
+  padding: 15px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.maps-button {
+  background: linear-gradient(135deg, #4285f4 0%, #34a853 100%);
+  color: white;
+}
+
+.maps-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(66, 133, 244, 0.4);
+}
+
+.copy-button {
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+  color: white;
+}
+
+.copy-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(255, 152, 0, 0.4);
+}
+
+.refresh-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.refresh-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+.stop-watch-button {
+  background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+  color: white;
+}
+
+.stop-watch-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(244, 67, 54, 0.4);
+}
+
+.watching-indicator {
+  background: rgba(76, 175, 80, 0.1);
+  color: #4caf50;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.watching-dot {
+  width: 12px;
+  height: 12px;
+  background: #4caf50;
+  border-radius: 50%;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@media (max-width: 480px) {
+  .location-card {
+    padding: 20px;
+  }
+
+  .coordinate-item {
+    font-size: 1rem;
+  }
+
+  .coordinate-item .value {
+    font-size: 1rem;
+  }
+
+  .location-actions {
+    gap: 10px;
+  }
+
+  .maps-button,
+  .copy-button,
+  .refresh-button,
+  .stop-watch-button {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+}
